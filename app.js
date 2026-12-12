@@ -51,7 +51,7 @@ function render(){
  const lessons = activeLessons(day,week);
  document.getElementById("todaySchedule").innerHTML = lessons.length
   ? lessons.map(lessonHTML).join("")
-  : '<div class="empty">Сегодня занятий нет. Можно немного выдохнуть ☁️</div>';
+  : '<div class="empty">Сегодня занятий нет. Можно немного династии ☁️</div>';
  document.getElementById("allScheduleContent").innerHTML = schedule.slice(0,6).map(d =>
   `<div class="day-block"><h3>${d.name}</h3>${
    d.lessons.length ? d.lessons.map(item=>lessonHTML({
