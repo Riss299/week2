@@ -41,7 +41,7 @@ function lessonHTML(item){
 function render(){
  const now = new Date();
  const week = getWeek(now);
- const day = schedule[now.getDay()];
+ const day = schedule[(now.getDay() + 6) % 7];
  const heading = `${day.name} ${String(now.getDate()).padStart(2,"0")}.${String(now.getMonth()+1).padStart(2,"0")}`;
  document.getElementById("weekNumber").textContent = week;
  document.getElementById("weekCaption").textContent = week===1 ? "первая учебная неделя" : "вторая учебная неделя";
