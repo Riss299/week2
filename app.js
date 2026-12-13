@@ -1,5 +1,5 @@
 // 1 сентября 2026 года — начало первой учебной недели.
-const START = new Date(2026, 8, 1);
+const START = new Date(2026, 7, 31);
 const schedule = [
  {day:0,name:"Понедельник",lessons:[
   {time:"09:00–10:30",name:"Математическая статистика",weeks:[1]},
